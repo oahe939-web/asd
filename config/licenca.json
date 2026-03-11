@@ -1,0 +1,17 @@
+{
+  "codigo": "MSP-4DDS2-3H8CA-VRQ6M",
+  "tipo": "pro",
+  "nome": "PRO",
+  "dataAtivacao": "2026-03-11T16:51:39.902Z",
+  "dataExpiracao": "2027-03-11T16:51:39.902Z",
+  "ativa": true,
+  "diasValidade": 365,
+  "modulos": [
+    "faturas",
+    "pagamentos",
+    "notas-credito",
+    "fornecedores",
+    "relatorios",
+    "banco-horas"
+  ]
+}
